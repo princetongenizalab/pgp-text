@@ -39,6 +39,41 @@
       "schema:position": 1
     },
     {
+      "etag": "\"66ca9db51ce2c6853a773fa1ef7403c6\"",
+      "id": "https://geniza.princeton.edu/annotations/43be9135-0142-4e35-876d-68fa070d7cff/",
+      "type": "Annotation",
+      "created": "2026-11-29T01:50:22.793477+00:00",
+      "modified": "2026-11-29T01:50:22.793488+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/22/",
+      "target": {
+        "source": {
+          "id": "http://cudl.lib.cam.ac.uk/iiif/MS-TS-00012-00263/canvas/1",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/7185/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:186.99166870117188,187.77008056640625,3813.645782470703,6847.009704589844",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Recto",
+          "value": "",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "translating"
+      ],
+      "schema:position": 1
+    },
+    {
       "etag": "\"c1c58cee523a8588dcf041cefe2d58a6\"",
       "id": "https://geniza.princeton.edu/annotations/afb12bc2-50ed-42f4-9b5f-ae55c8d7844a/",
       "type": "Annotation",
@@ -70,6 +105,41 @@
       "motivation": [
         "sc:supplementing",
         "transcribing"
+      ],
+      "schema:position": 2
+    },
+    {
+      "etag": "\"007a4826d4d9309eee39edc7553ccc21\"",
+      "id": "https://geniza.princeton.edu/annotations/4ea554d4-0d9a-473a-905d-043ba286997d/",
+      "type": "Annotation",
+      "created": "2026-11-29T01:51:33.896797+00:00",
+      "modified": "2026-11-29T01:51:33.896807+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/22/",
+      "target": {
+        "source": {
+          "id": "http://cudl.lib.cam.ac.uk/iiif/MS-TS-00012-00263/canvas/1",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/7185/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:3970.5458984375,2285.304443359375,963.6513671875,4852.955810546875",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Recto, right margin",
+          "value": "",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "translating"
       ],
       "schema:position": 2
     }
