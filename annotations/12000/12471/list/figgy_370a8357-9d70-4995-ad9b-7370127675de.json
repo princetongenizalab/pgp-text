@@ -1,0 +1,77 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://geniza.princeton.edu/annotations/search/?uri=https%3A%2F%2Ffiggy.princeton.edu%2Fconcern%2Fscanned_resources%2Fd825f522-82eb-464a-8f80-7911b18c1018%2Fmanifest%2Fcanvas%2F370a8357-9d70-4995-ad9b-7370127675de&manifest=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F12471%2Fiiif%2Fmanifest%2F",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "etag": "\"36f248de0731255db3f745a726a70208\"",
+      "id": "https://geniza.princeton.edu/annotations/2437620d-8a03-4ad7-9720-a34b390d9306/",
+      "type": "Annotation",
+      "created": "2026-11-29T02:24:47.019327+00:00",
+      "modified": "2026-11-29T02:24:53.040113+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/271/",
+      "target": {
+        "source": {
+          "id": "https://figgy.princeton.edu/concern/scanned_resources/d825f522-82eb-464a-8f80-7911b18c1018/manifest/canvas/370a8357-9d70-4995-ad9b-7370127675de",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/12471/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:1279.2254638671875,649.5390625,3915.2144775390625,2709.1953125",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Recto, above",
+          "value": "",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "transcribing"
+      ],
+      "schema:position": 1
+    },
+    {
+      "etag": "\"d200555f613597d3f2ab355bf6f09db1\"",
+      "id": "https://geniza.princeton.edu/annotations/ceb2d9d9-4c76-46f2-971c-b09410a0175f/",
+      "type": "Annotation",
+      "created": "2026-11-29T02:23:56.396028+00:00",
+      "modified": "2026-11-29T02:24:53.038713+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/271/",
+      "target": {
+        "source": {
+          "id": "https://figgy.princeton.edu/concern/scanned_resources/d825f522-82eb-464a-8f80-7911b18c1018/manifest/canvas/370a8357-9d70-4995-ad9b-7370127675de",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/12471/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:1205.05078125,3317.9658203125,3306.78857421875,5211.181640625",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Recto, below",
+          "value": "",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "transcribing"
+      ],
+      "schema:position": 2
+    }
+  ]
+}
