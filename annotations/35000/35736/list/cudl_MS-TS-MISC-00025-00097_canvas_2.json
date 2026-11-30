@@ -1,0 +1,42 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://geniza.princeton.edu/annotations/search/?uri=http%3A%2F%2Fcudl.lib.cam.ac.uk%2Fiiif%2FMS-TS-MISC-00025-00097%2Fcanvas%2F2&manifest=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F35736%2Fiiif%2Fmanifest%2F",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "etag": "\"4eeb74ae4cf55356e221cf5b90894893\"",
+      "id": "https://geniza.princeton.edu/annotations/3ce73ea8-8aac-499e-8008-f6c0cee95c85/",
+      "type": "Annotation",
+      "created": "2026-11-30T07:07:48.444349+00:00",
+      "modified": "2026-11-30T07:07:48.444363+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1220/",
+      "target": {
+        "source": {
+          "id": "http://cudl.lib.cam.ac.uk/iiif/MS-TS-MISC-00025-00097/canvas/2",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/35736/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:89.50440979003906,738.6810913085938,2794.616683959961,5060.450256347656",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Verso",
+          "value": "\n<ol><li>]\u0627\u0644\u0631\u0627\u064a \u0627\u0644\u0633\u0627\u0645\u064a</li>\n<li>]\u0640\u0627\u0631 \u0628\u0627\u0644\u0648\u0642\u0648\u0641 \u0639\u0644\u0649 \u0645\u0627 \u0627\u0646\u0647\u0627\u0647</li>\n<li>]\u0640\u062f\u062a\u0647 \u0648\u064a\u0642\u0641 \u0639\u0646\u062f&nbsp;</li>\n<li>]\u0644\u0647 \u0641\u064a \u0627\u0646 \u0634\u0627 \u0627\u0644\u0644\u0647</li>\n<li>]...\u0627\u0644\u0633\u0627\u062f\u0633 \u0648\u0627\u0644\u0639\u0634\u0631\u064a\u0646</li></ol>\n",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "transcribing"
+      ],
+      "schema:position": 1
+    }
+  ]
+}
