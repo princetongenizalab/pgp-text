@@ -1,0 +1,77 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://geniza.princeton.edu/annotations/search/?uri=https%3A%2F%2Fcudl.lib.cam.ac.uk%2Fiiif%2FMS-TS-00020-00173%2Fcanvas%2F2&manifest=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F9262%2Fiiif%2Fmanifest%2F",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "etag": "\"4ec3bc82f81f2396c4b2e3b1a4e24fd0\"",
+      "id": "https://geniza.princeton.edu/annotations/9567eda2-4020-48f5-92f3-d43a41a44e43/",
+      "type": "Annotation",
+      "created": "2026-12-01T18:01:36.105910+00:00",
+      "modified": "2026-12-01T18:01:36.105920+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1561/",
+      "target": {
+        "source": {
+          "id": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-00020-00173/canvas/2",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/9262/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:466.46826171875,1144.142578125,2875.39208984375,838.6558837890625",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Verso, address",
+          "value": "<p dir=\"ltr\">1a. To the honour of, our esteemed prince, the honourable, great and holy,</p>\n<p dir=\"ltr\">2a. our master and teacher Nathan ha-Kohen son of the honourable, great and holy\u00a0</p>\n<p dir=\"ltr\">3a. teacher Solomon\u2014his rest be in Eden.</p>\n<p dir=\"ltr\"></p>\n<p dir=\"ltr\">1b. Your lowly student,\u00a0</p>\n<p dir=\"ltr\">2b. Jacob son of Salim\u2014\u00a0</p>\n<p dir=\"ltr\">3b. the spirit of the Lord give him rest.</p>\n<p></p>",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "translating"
+      ],
+      "schema:position": 1
+    },
+    {
+      "etag": "\"71b1b5544c5fa242395acfa9543841bd\"",
+      "id": "https://geniza.princeton.edu/annotations/b48fe1eb-52b2-4d4f-abb7-1c700d3860ee/",
+      "type": "Annotation",
+      "created": "2026-12-01T18:02:30.637224+00:00",
+      "modified": "2026-12-01T18:02:45.536543+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1561/",
+      "target": {
+        "source": {
+          "id": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-00020-00173/canvas/2",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/9262/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:569.2838745117188,2213.4326171875,2378.8252563476562,416.147216796875",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Verso, note",
+          "value": "\n<ol><li>He will request a praise for Abyan afterwards.</li></ol>\n",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "translating"
+      ],
+      "schema:position": 2
+    }
+  ]
+}
