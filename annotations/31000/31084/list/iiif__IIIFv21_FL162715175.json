@@ -737,6 +737,41 @@
         "transcribing"
       ],
       "schema:position": 11
+    },
+    {
+      "etag": "\"edb3418584e25bdc002645f80ff3ec87\"",
+      "id": "https://geniza.princeton.edu/annotations/e330781a-ac13-4ac9-977c-ddc4d58d714a/",
+      "type": "Annotation",
+      "created": "2026-12-01T19:10:49.517344+00:00",
+      "modified": "2026-12-01T19:10:49.517354+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1230/",
+      "target": {
+        "source": {
+          "id": "https://iiif.nli.org.il/IIIFv21/FL162715175",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/31084/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:3796.75048828125,9793.39453125,463.75146484375,622.7109375",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Recto, witnesses, seventh",
+          "value": "\n<ol><li>Ah\u0323mad ibn</li>\n<li>...</li>\n<li>bore witness</li>\n<li>to the judge.</li></ol>\n",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "translating"
+      ],
+      "schema:position": 11
     }
   ]
 }
