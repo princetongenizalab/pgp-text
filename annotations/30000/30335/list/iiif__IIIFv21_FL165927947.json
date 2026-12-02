@@ -1,0 +1,42 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://geniza.princeton.edu/annotations/search/?uri=https%3A%2F%2Fiiif.nli.org.il%2FIIIFv21%2FFL165927947&manifest=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F30335%2Fiiif%2Fmanifest%2F",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "etag": "\"69909c51ec58be09811a9260af5c034a\"",
+      "id": "https://geniza.princeton.edu/annotations/070d48d3-7b59-456d-9b56-d6638e916358/",
+      "type": "Annotation",
+      "created": "2026-12-02T15:25:37.485412+00:00",
+      "modified": "2026-12-02T15:25:37.485423+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1221/",
+      "target": {
+        "source": {
+          "id": "https://iiif.nli.org.il/IIIFv21/FL165927947",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/30335/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:1538.763427734375,2359.5390625,1582.610595703125,1554.724609375",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Verso, address",
+          "value": "\n<ol><li>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \u05d1\u05f3\u05f3\u05d4</li>\n<li>\u05d9\u05e2\u05dc\u05d4 \u05d5\u05d9\u05d1\u05d0 \u05dc\u05de\u05e2\u05dc\u05ea \u05d4\u05d9\u05e7\u05e8 \u05e0\u05e9\u05d0 \u05d5\u05e0\u05e2\u05f3 \u05db\u05de\u05d4\u05f3\u05f3\u05e8 \u05d0\u05dc \u05e1\u05d9\u05f3</li>\n<li>\u05e9\u05de\u05e2\u05d5\u05df \u05e4\u05e8\u05e0\u05e1\u05d9\u05e1 \u05d9\u05e6\u05f3\u05f3\u05d5 \u05d4\u05f3 \u05d0..\u05d5 \u05d0\u05ea \u05d4\u05d1\u05e8\u05db\u05d4 \u05d0\u05db\u05d9\u05f3\u05f3\u05e8</li>\n<li>&nbsp; &nbsp; \u05de\u05e0\u05d0 \u05d0\u05de\u05d5\u05df&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \u05dc\u05de\u05e6\u05e8\u05d9\u05dd</li>\n<li>&nbsp; &nbsp; &nbsp; &nbsp;\u05d9\u05e2\u05f3\u05f3\u05d0&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \u05d5\u05e4\u05d9\u05d2\u05d9\u05f3\u05f3\u05df \u05e0\u05d7\u05f3\u05f3\u05e9&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;\u05d9\u05e2\u05f3\u05f3\u05d0&nbsp;</li></ol>\n",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "transcribing"
+      ],
+      "schema:position": 1
+    }
+  ]
+}
