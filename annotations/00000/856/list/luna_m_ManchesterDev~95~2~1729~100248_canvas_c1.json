@@ -4,6 +4,41 @@
   "@type": "sc:AnnotationList",
   "resources": [
     {
+      "etag": "\"6d8f3f6f44e49f3d70e677df2415efb1\"",
+      "id": "https://geniza.princeton.edu/annotations/29a10faa-bbca-43b3-a50e-d344094c3f0e/",
+      "type": "Annotation",
+      "created": "2026-12-03T20:46:55.807308+00:00",
+      "modified": "2026-12-03T20:49:38.937222+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1565/",
+      "target": {
+        "source": {
+          "id": "https://luna.manchester.ac.uk/luna/servlet/iiif/m/ManchesterDev~95~2~1729~100248/canvas/c1",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/856/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:2347.3115234375,712.8961181640625,1301.5888671875,548.42236328125",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Verso, address (right)",
+          "value": "<p>To my father, whom I love, my lord, the elder Ab\u016b [Nas]r Sal\u0101ma b. Sa\u2018\u012bd, known as Ibn Nufay\u2018. [May God prolong his\u00a0 life] and make his honoured position permanent.</p>",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "translating"
+      ],
+      "schema:position": 1
+    },
+    {
       "etag": "\"f6cff5f054d9d72c6d8b517ceae54a73\"",
       "id": "https://geniza.princeton.edu/annotations/3a6b9b2b-ef5f-417a-b5d0-4dae1010b604/",
       "type": "Annotation",
