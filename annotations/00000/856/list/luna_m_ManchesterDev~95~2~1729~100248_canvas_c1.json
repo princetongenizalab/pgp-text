@@ -73,6 +73,41 @@
         "transcribing"
       ],
       "schema:position": 2
+    },
+    {
+      "etag": "\"39da28eeabdfaabb1c29cec637944cec\"",
+      "id": "https://geniza.princeton.edu/annotations/6a1d54d1-6fcf-4d3b-9bd7-7d2c3ec88fe1/",
+      "type": "Annotation",
+      "created": "2026-12-03T20:50:07.553811+00:00",
+      "modified": "2026-12-03T20:50:07.553824+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1565/",
+      "target": {
+        "source": {
+          "id": "https://luna.manchester.ac.uk/luna/servlet/iiif/m/ManchesterDev~95~2~1729~100248/canvas/c1",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/856/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:1177.343994140625,658.0538940429688,489.923828125,380.23944091796875",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Verso, address (left)",
+          "value": "<p>His son\u2014may he be made his ransom.</p>",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "translating"
+      ],
+      "schema:position": 2
     }
   ]
 }
