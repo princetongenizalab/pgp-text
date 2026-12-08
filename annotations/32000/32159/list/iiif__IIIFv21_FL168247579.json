@@ -1,0 +1,42 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://geniza.princeton.edu/annotations/search/?uri=https%3A%2F%2Fiiif.nli.org.il%2FIIIFv21%2FFL168247579&manifest=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F32159%2Fiiif%2Fmanifest%2F",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "etag": "\"12759b7e94bdccaa61bc84021148553d\"",
+      "id": "https://geniza.princeton.edu/annotations/9a33165c-1d75-4804-bb29-94db603b16a6/",
+      "type": "Annotation",
+      "created": "2026-12-08T16:59:00.416321+00:00",
+      "modified": "2026-12-08T16:59:16.378558+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1221/",
+      "target": {
+        "source": {
+          "id": "https://iiif.nli.org.il/IIIFv21/FL168247579",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/32159/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:2544.27587890625,1948.96240234375,1162.731689453125,1596.314697265625",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Verso, address",
+          "value": "\n<ol><li>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;\u05d1\u05e2\u05f3\u05f3\u05d4&nbsp;</li>\n<li>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \u05d0\u05d4\u05f3 \u05d0\u05dc\u05e1\u05d9\u05f3 \u05e7\u05d0\u05e8\u05d5 \u05e4'\u05e8\u05e0\u05e1\u05d9\u05e1 \u05e7\u05d5\u05de\u05e4\u05d0\u05e0\u05d9\u05d9\u05d0</li>\n<li>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \u05d5\u05e4\u05d2\u05d9\u05f3\u05f3\u05df</li>\n<li>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \u05e0\u05d7\u05e9</li></ol>\n",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "transcribing"
+      ],
+      "schema:position": 1
+    }
+  ]
+}
