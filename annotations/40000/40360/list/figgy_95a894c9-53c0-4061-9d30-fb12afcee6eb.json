@@ -1,0 +1,41 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://geniza.princeton.edu/annotations/search/?uri=https%3A%2F%2Ffiggy.princeton.edu%2Fconcern%2Fscanned_resources%2F1fc329ce-1cd7-48db-a23f-5ad2e7ff510c%2Fmanifest%2Fcanvas%2F95a894c9-53c0-4061-9d30-fb12afcee6eb&manifest=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F40360%2Fiiif%2Fmanifest%2F",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "etag": "\"87cc5b118b4e7314ba7dbeac381fb9a0\"",
+      "id": "https://geniza.princeton.edu/annotations/81c194c0-f766-43f8-a30e-2f8fb2a37a9b/",
+      "type": "Annotation",
+      "created": "2026-12-08T05:39:41.267847+00:00",
+      "modified": "2026-12-08T05:39:41.267862+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1218/",
+      "target": {
+        "source": {
+          "id": "https://figgy.princeton.edu/concern/scanned_resources/1fc329ce-1cd7-48db-a23f-5ad2e7ff510c/manifest/canvas/95a894c9-53c0-4061-9d30-fb12afcee6eb",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/40360/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:920.1368408203125,1093.84228515625,2445.5960693359375,2573.842041015625",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "value": "\n<ol><li>\u05d5\u05d4\u05d1\u05d0\u05df \u05d1\u05df \u05d0\u05e1\u05d7\u05e7 \u05e2\u05db\u05d0\u05d5\u05d9</li>\n<li>\u05d5\u05d4\u05d1\u05d0\u05df \u05d1\u05df \u05e9\u05d1\u05d0\u05ea</li>\n<li>\u05d5\u05d7\u05d9\u05e9 \u05d1\u05df \u05d0\u05dc\u05d5\u05df \u05d0\u05dc\u05d7\u05de\u05d0\u05dc</li>\n<li>\u05d5\u05d4\u05d1 \u05d1\u05df \u05d0\u05d1\u05e8\u05d4\u05d9\u05dd \u05d0\u05dc\u05de\u05d5\u05e6\u05dc\u05d9</li>\n<li>\u05d5\u05d4\u05d1 \u05d1\u05df \u05db\u05dc\u05e3 \u05d0\u05dc\u05e6\u05d5\u05e8\u05d9</li>\n<li>\u05d5\u05d4\u05d1\u05d0\u05df \u05d1\u05df \u05d0\u05dc\u05d3\u05e8\u05d0\u05e7\u05df(?)</li></ol>\n",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "transcribing"
+      ],
+      "schema:position": 1
+    }
+  ]
+}
