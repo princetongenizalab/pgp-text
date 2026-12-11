@@ -36,6 +36,41 @@
         "transcribing"
       ],
       "schema:position": 1
+    },
+    {
+      "etag": "\"e43dbc9aba6c23cd537e4e6ef08cbdea\"",
+      "id": "https://geniza.princeton.edu/annotations/9f195064-a770-4b65-95b1-e8fc788c178d/",
+      "type": "Annotation",
+      "created": "2026-12-11T05:45:40.230722+00:00",
+      "modified": "2026-12-11T05:49:35.524691+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1228/",
+      "target": {
+        "source": {
+          "id": "https://iiif.nli.org.il/IIIFv21/FL169327307",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/7041/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:276.60101318359375,376.8672790527344,2595.3989868164062,1141.9437561035156",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Verso (address)",
+          "value": "\n<ol><li>My master and my Lord, Mab\u016brak (=Mub\u0101rak) b.</li>\n<li>Ibr\u0101him b. Sabr\u0101</li>\n<li>God is his reliance and aid.</li>\n<li>His patron, M\u016bs\u0101</li>\n<li>b. D\u0101w\u016bd</li>\n<li>al-Mi\u1e63r\u012b</li></ol>\n",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "translating"
+      ],
+      "schema:position": 1
     }
   ]
 }
