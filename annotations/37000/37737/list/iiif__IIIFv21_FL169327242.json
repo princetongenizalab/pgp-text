@@ -1,0 +1,42 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://geniza.princeton.edu/annotations/search/?uri=https%3A%2F%2Fiiif.nli.org.il%2FIIIFv21%2FFL169327242&manifest=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F37737%2Fiiif%2Fmanifest%2F",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "etag": "\"34ce7c59d2115a006d26f77c1e033aca\"",
+      "id": "https://geniza.princeton.edu/annotations/c9ae21c9-2906-4132-b900-07822084da11/",
+      "type": "Annotation",
+      "created": "2026-12-11T04:27:46.787547+00:00",
+      "modified": "2026-12-11T04:27:46.787556+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1220/",
+      "target": {
+        "source": {
+          "id": "https://iiif.nli.org.il/IIIFv21/FL169327242",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/37737/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:56.51121139526367,497.0824279785156,1511.7970161437988,1866.3350524902344",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Recto",
+          "value": "\n<ol><li>\u0627\u0644\u0639\u0641\u064a\u0641 \u0648\u0627\u0644\u0634\u064a\u062e \u0627\u0644\u0640[</li>\n<li>\u0645\u0646 \u0627\u0644\u0633\u0646\u0629 \u0627\u0644\u062d\u0627\u0644\u064a\u0629 \u0644\u0645\u0646 \u064a\u0635\u0644\u0647\u0627[</li>\n<li>\u0633\u062a\u0629 \u0641\u064a \u0647\u0630\u0627 \u0627\u0644\u064a\u0648\u0645 \u0648\u0642\u062f[</li>\n<li>\u0641\u064a\u0647\u0627 \u0644\u0627\u062c\u0644 \u062d\u0636\u0648\u0631\u0647 \u0648\u0627\u0644\u062c\u0627\u062f[</li></ol>\n",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "transcribing"
+      ],
+      "schema:position": 1
+    }
+  ]
+}
