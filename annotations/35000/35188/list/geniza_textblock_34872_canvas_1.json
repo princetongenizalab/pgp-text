@@ -1,0 +1,41 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://geniza.princeton.edu/annotations/search/?uri=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F35188%2Fiiif%2Ftextblock%2F34872%2Fcanvas%2F1%2F&manifest=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F35188%2Fiiif%2Fmanifest%2F",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "etag": "\"6e9b3411862b1537270d2b6662e8c2ff\"",
+      "id": "https://geniza.princeton.edu/annotations/2e47b2fa-12ee-4a80-8ca1-af5a0588b11c/",
+      "type": "Annotation",
+      "created": "2026-12-12T05:49:29.481884+00:00",
+      "modified": "2026-12-12T05:49:29.481893+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/961/",
+      "target": {
+        "source": {
+          "id": "https://geniza.princeton.edu/documents/35188/iiif/textblock/34872/canvas/1/",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/35188/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:41.21875,28.93359375,604.78125,349.06640625",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "value": "<p></p>\n\n<ol><li dir=\"rtl\">\n\u0648\u062a\u063a\u064a\u064a\u0631 \u0628\u0627\u0644\u0647\u0645\u0627 \u0648\u0627\u0635\u0644\u0627\u062d \u0627\u062d\u0648\u0627\u0644\u0647\u0645\u0627 \u0648\u062a\u0633\u062f\u064a\u062f \u0627\u0645\u0648\u0631\u0647\u0645\u0627 [...]\n</li>\n<li dir=\"rtl\">\n\u0639\u0645\u0631\u0627\u0646 \u0628\u0646 \u0644\u0627\u0648\u064a \u0628\u0627\u0644\u0634\u062f \u0645\u0646\u0647 \u0641\u064a \u0630\u0644\u0643 \u0648\u0627\u0644\u0645\u0636\u0627\u0641\u0631\u0629 \u0644\u0647 \u0639\u0644\u064a\u0647\u00a0\n</li>\n<li dir=\"rtl\">\n\u0648\u0627\u0633\u062a\u0638\u0647\u0631 \u0641\u064a \u0647\u0630\u0627 \u0627\u0644\u0628\u0627\u0628 \u0628\u0645\u0627 \u064a\u0648\u062c\u0628 \u0627\u0644\u062f\u064a\u0648\u0627\u0646 \u0627\u0644\u0627\u0633\u062a\u0638\u0647\u0627\u0631\n</li>\n<li dir=\"rtl\">\n[\u0641\u064a\u0647] \n</li></ol>\n",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "transcribing"
+      ],
+      "schema:position": 1
+    }
+  ]
+}
