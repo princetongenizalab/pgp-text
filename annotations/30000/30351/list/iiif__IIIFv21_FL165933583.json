@@ -1,0 +1,42 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://geniza.princeton.edu/annotations/search/?uri=https%3A%2F%2Fiiif.nli.org.il%2FIIIFv21%2FFL165933583&manifest=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F30351%2Fiiif%2Fmanifest%2F",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "etag": "\"602880fad70e0a7393d55d2fa923842b\"",
+      "id": "https://geniza.princeton.edu/annotations/c6bc43f6-9106-4f26-84e3-0625957eb28f/",
+      "type": "Annotation",
+      "created": "2026-12-15T16:46:06.515738+00:00",
+      "modified": "2026-12-15T16:46:06.515750+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1221/",
+      "target": {
+        "source": {
+          "id": "https://iiif.nli.org.il/IIIFv21/FL165933583",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/30351/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:1797.855224609375,2450.12109375,600.01513671875,1977.8896484375",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Verso, address",
+          "value": "\n<ol><li>\u05dc\u05d9\u05d3 \u05d0\u05d7\u05d9\u05e0\u05d5 \u05e1\u05d9\u05f3 \u05d7\u05d9\u05d9\u05dd \u05e8\u05d5\u05e1\u05d0\u05e0\u05d5 \u05e0\u05e8\u05f3\u05f3[\u05d5 ...] \u05dc\u05dc \u05de\u05e0\u05e6\u05d5\u05e8\u05d0</li>\n<li>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \u05de\u05de\u05e6\u05e8[\u05d9\u05dd]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \u05d5\u05e4\u05d2\u05d9\u05f3\u05f3\u05df&nbsp; &nbsp; &nbsp;[\u05d9\u05e2\u05f3\u05f3\u05d0]</li>\n<li>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \u05d9\u05e2[\u05f3\u05f3\u05d0]&nbsp; &nbsp;&nbsp;</li></ol>\n",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "transcribing"
+      ],
+      "schema:position": 1
+    }
+  ]
+}
