@@ -1,0 +1,77 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://geniza.princeton.edu/annotations/search/?uri=http%3A%2F%2Fcudl.lib.cam.ac.uk%2Fiiif%2FMS-TS-00012-00201%2Fcanvas%2F1&manifest=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F40192%2Fiiif%2Fmanifest%2F",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "etag": "\"35cf7ef6ba8463a16c7ec17da184446b\"",
+      "id": "https://geniza.princeton.edu/annotations/08961b96-df34-43ef-b925-83e38cc0321e/",
+      "type": "Annotation",
+      "created": "2026-12-17T01:46:58.227218+00:00",
+      "modified": "2026-12-17T01:47:11.287607+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1571/",
+      "target": {
+        "source": {
+          "id": "http://cudl.lib.cam.ac.uk/iiif/MS-TS-00012-00201/canvas/1",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/40192/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:380.5981750488281,879.3258666992188,2005.1374206542969,2690.0671997070312",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Recto, top",
+          "value": "<p dir=\"ltr\"><i>In your name, O merciful one!\u00a0</i></p>\n<p dir=\"ltr\">What does the precious and glorious eminence, our master and teacher Moses, the great officer of God\u2019s people, the officer of all the house of Israel, the light of the world and its marvel, from the rising of the sun to its setting, may his glory be exalted and his honor increased, say about a community of Israelites located in a (certain) place, and among them is a precentor who prays before them, and there were words between that precentor and one of them, and that individual swore that he would not pray behind that precentor, (an oath worded) without specification, without stipulating a time; then, when he got over the words (which had passed between them), he was exceedingly repentant and regretful because of what happened as a result of it (the oath) and his absence from the communal prayer. Let our master instruct us whether it is incumbent on him to remain under his oath, or whether he may pray behind that precentor, and may his recompense from heaven be doubled.</p>",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "translating"
+      ],
+      "schema:position": 1
+    },
+    {
+      "etag": "\"f09657126e7fb0244bae9b89b83f399e\"",
+      "id": "https://geniza.princeton.edu/annotations/4c6224a5-432d-4b2a-b8e9-63e39fea9fa5/",
+      "type": "Annotation",
+      "created": "2026-12-17T01:48:25.376983+00:00",
+      "modified": "2026-12-17T01:48:25.376993+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1571/",
+      "target": {
+        "source": {
+          "id": "http://cudl.lib.cam.ac.uk/iiif/MS-TS-00012-00201/canvas/1",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/40192/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:352.089111328125,3528.766357421875,2181.8935546875,2075.459716796875",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Recto, bottom",
+          "value": "<p></p>\n<p dir=\"ltr\">The oath obligates him and he is forbidden to pray behind him forever. Unless he repents (of his oath), and (in that case) the law regarding him is like the law regarding anyone who repents of his oath, who is in need of dissolution by a sage following the repentance.</p>",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "translating"
+      ],
+      "schema:position": 2
+    }
+  ]
+}
