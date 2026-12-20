@@ -1,0 +1,42 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://geniza.princeton.edu/annotations/search/?uri=http%3A%2F%2Fcudl.lib.cam.ac.uk%2Fiiif%2FMS-TS-NS-00099-00009%2Fcanvas%2F2&manifest=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F26305%2Fiiif%2Fmanifest%2F",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "etag": "\"96982c6788d2e35ef7f9e5d4df7c7269\"",
+      "id": "https://geniza.princeton.edu/annotations/05148dfd-f508-4943-b896-8f80e00a068d/",
+      "type": "Annotation",
+      "created": "2026-12-20T06:45:42.255939+00:00",
+      "modified": "2026-12-20T06:45:42.255951+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1220/",
+      "target": {
+        "source": {
+          "id": "http://cudl.lib.cam.ac.uk/iiif/MS-TS-NS-00099-00009/canvas/2",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/26305/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:329.6653137207031,2498.127197265625,1997.9162292480469,2274.366943359375",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Verso",
+          "value": "\n<ol><li>]\u0644\u0645\u0646 \u064a\u0643\u0648\u0646 \u0645\u0646 \u0627\u0644\u0631\u0627\u064a \u0645\u0639\u0627\u0631\u0643(\u061f)</li>\n<li>\u0644\u0627 \u064a\u0645\u0643\u0646 \u0645\u062c\u064a\u0643 \u062a\u0628\u063a \u0647\u0630\u0627 \u0627\u0644\u0643\u062a\u0627\u0628</li>\n<li>]\u0635\u0631\u0641\u0647\u0627 \u0641\u064a \u0634\u0631\u0627 \u0642\u0645\u062d \u0644\u0647\u0645</li>\n<li>]\u0640\u0647\u0627 \u0645\u0639 \u062c\u0648\u0627\u0628 \u0647\u0630\u0627 \u0627\u0644\u0643\u062a\u0627\u0628</li>\n<li>]\u0640\u064a\u0627 \u0627\u0646\u062a \u0645\u0634\u062a\u063a\u0644 ..\u0645\u0646 \u0642\u0644\u0648\u0628\u0646\u0627</li>\n<li>\u0628\u0630\u0644\u0643 \u0648\u0627\u0644\u0633\u0644\u0627\u0645</li></ol>\n",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "transcribing"
+      ],
+      "schema:position": 1
+    }
+  ]
+}
