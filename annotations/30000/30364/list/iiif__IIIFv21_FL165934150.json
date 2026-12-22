@@ -1,0 +1,42 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://geniza.princeton.edu/annotations/search/?uri=https%3A%2F%2Fiiif.nli.org.il%2FIIIFv21%2FFL165934150&manifest=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F30364%2Fiiif%2Fmanifest%2F",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "etag": "\"137644923f91cd2f9a40f45e385148ec\"",
+      "id": "https://geniza.princeton.edu/annotations/6fb113a7-f360-463c-b36c-751905182bd8/",
+      "type": "Annotation",
+      "created": "2026-12-22T18:41:30.436573+00:00",
+      "modified": "2026-12-22T18:41:41.401163+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1221/",
+      "target": {
+        "source": {
+          "id": "https://iiif.nli.org.il/IIIFv21/FL165934150",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/30364/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:1068.519287109375,3002.013916015625,1489.584228515625,1793.909423828125",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Verso, address",
+          "value": "\n<ol><li>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;\u05d1\u05e2\u05f3\u05f3\u05d4</li>\n<li>\u05d0\u05d4 \u05d0\u05dc \u05d0\u05d7\u05d9 \u05d9\u05d3\u05d9\u05df \u05db\u05de\u05d4\u05f3\u05f3\u05e8 \u05de\u05e9\u05d4 \u05df\u05f3 \u05e0\u05e2\u05d9\u05dd \u05d9\u05e6\u05f3\u05f3\u05d5 \u05db\u05d9\u05f3\u05f3\u05e8</li>\n<li>\u05dc\u05e0\u05d0 \u05d0\u05de\u05d5\u05df&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;\u05d5\u05e4\u05d9\u05d2\u05d9\u05f3\u05f3\u05df \u05e0\u05d7\u05e9</li></ol>\n",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "transcribing"
+      ],
+      "schema:position": 1
+    }
+  ]
+}
