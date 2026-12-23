@@ -1,0 +1,42 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://geniza.princeton.edu/annotations/search/?uri=http%3A%2F%2Fcudl.lib.cam.ac.uk%2Fiiif%2FMS-TS-G-00001-00078%2Fcanvas%2F2&manifest=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F42987%2Fiiif%2Fmanifest%2F",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "etag": "\"2269ea86e21f2361017bd91e0e6d6461\"",
+      "id": "https://geniza.princeton.edu/annotations/94e46eaf-5df5-46b3-a5ab-78c5e7ce4631/",
+      "type": "Annotation",
+      "created": "2026-12-23T18:02:59.231418+00:00",
+      "modified": "2026-12-23T18:02:59.231425+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/1571/",
+      "target": {
+        "source": {
+          "id": "http://cudl.lib.cam.ac.uk/iiif/MS-TS-G-00001-00078/canvas/2",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/42987/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:5721.3759765625,3472.771240234375,4008.3330078125,1210.494384765625",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Verso, middle of right column",
+          "value": "<p>And where there is a deceased person who is uncultured and there are rabbis who are reciting (Talmudic texts) and there are fewer than ten other people to accompany him to the cemetery, should they desist and accompany him or not? The Halakhah is thus: even though that deceased person is not a \u201cson of Torah,\u201d even a woman and even a male or a female child, and those rabbis who are reciting are great men, they are obligated to desist and accompany the deceased person\u2014for if he were a \u201cson of Torah\u201d (even) ten or twenty men would not suffice for him, but (rather) we would require as the rabbis said, \u201cwe desist from learning Torah to take out a deceased person\u201d and the entire discussion. </p>",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "translating"
+      ],
+      "schema:position": 1
+    }
+  ]
+}
