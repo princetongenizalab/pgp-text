@@ -1,0 +1,42 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://geniza.princeton.edu/annotations/search/?uri=http%3A%2F%2Fcudl.lib.cam.ac.uk%2Fiiif%2FMS-OR-01080-J-00125%2Fcanvas%2F2&manifest=https%3A%2F%2Fgeniza.princeton.edu%2Fdocuments%2F2526%2Fiiif%2Fmanifest%2F",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "etag": "\"8e19754b4e97112ed5a27293948afd18\"",
+      "id": "https://geniza.princeton.edu/annotations/c4b0d11e-24d4-41a0-8114-9fc48ceeb6cb/",
+      "type": "Annotation",
+      "created": "2027-01-01T03:40:21.545519+00:00",
+      "modified": "2027-01-01T03:40:21.545529+00:00",
+      "dc:source": "https://geniza.princeton.edu/sources/99/",
+      "target": {
+        "source": {
+          "id": "http://cudl.lib.cam.ac.uk/iiif/MS-OR-01080-J-00125/canvas/2",
+          "type": "Canvas",
+          "partOf": {
+            "id": "https://geniza.princeton.edu/documents/2526/iiif/manifest/"
+          }
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "xywh=pixel:343.1999816894531,232.67295837402344,2726.533172607422,686.3999176025391",
+          "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "label": "Verso, address",
+          "value": "<p></p>\n\n<ol><li dir=\"ltr\">\nMay this letter arrive at Cairo the protected and handed to the exalted lord and elder\n</li>\n<li dir=\"ltr\">\nAbu'l-Barak\u0101t son of the exalted lord and elder Abu'l- Faraj son of the Chief,\n</li>\n<li dir=\"ltr\">\nJudge of the Jews. Handed over as a trust.\n</li></ol>\n",
+          "format": "text/html"
+        }
+      ],
+      "motivation": [
+        "sc:supplementing",
+        "translating"
+      ],
+      "schema:position": 1
+    }
+  ]
+}
